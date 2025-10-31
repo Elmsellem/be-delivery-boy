@@ -2,6 +2,7 @@
 
 namespace App\Controller\Admin;
 
+use App\Entity\DeliveryBoy;
 use App\Entity\User;
 use EasyCorp\Bundle\EasyAdminBundle\Attribute\AdminDashboard;
 use EasyCorp\Bundle\EasyAdminBundle\Config\Dashboard;
@@ -31,6 +32,7 @@ class DashboardController extends AbstractDashboardController
 
         yield MenuItem::section('Management');
         yield MenuItem::linkToCrud('Users', 'fa fa-user', User::class);
+        yield MenuItem::linkToCrud('Delivery boys', 'fa fa-user', DeliveryBoy::class);
 
         yield MenuItem::section('System');
         yield MenuItem::linkToLogout('Logout', 'fa fa-sign-out');
